@@ -1,0 +1,13 @@
+{
+	"$persist_version": 0,
+	"$value": [{
+			"BaseColor": "Mod/yVELLlG/Textures/GRAVES_BC.dds",
+			"BaseColorChannel": 0,
+			"Name": "CemeteryGrave",
+			"Normal": "Mod/yVELLlG/Textures/GRAVES_NM.dds",
+			"NormalChannel": 0,
+			"RM": "Mod/yVELLlG/Textures/GRAVES_RM.dds",
+			"RMChannel": 0,
+			"VertexColorUsages": []
+		}]
+}

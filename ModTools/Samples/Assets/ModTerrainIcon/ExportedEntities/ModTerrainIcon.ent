@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<entity path="">
+	<state id="idle">
+		<mesh_ref ref="mesh"/>
+	</state>
+	<mesh_description id="mesh">
+		<src file="C:/Users/H4/AppData/Roaming/Surviving Mars/ModAssets/FBX/ModTerrainIcon.fbx"/>
+		<mesh file="ModTerrainIcon_mesh.m.hgm"/>
+		<material file="ModTerrainIcon_mesh.mtl"/>
+		<bsphere value="0,0,50,1301"/>
+		<box min="-920,-920,50" max="920,920,50"/>
+	</mesh_description>
+</entity>

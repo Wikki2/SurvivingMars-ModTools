@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Materials>
+	<Material>
+		<BaseColorMap Name="9406000.dds" mc="0"/>
+		<SIMap Name="9406001.dds" mc="1"/>
+		<Property Opacity="41"/>
+		<Property ViewDependentOpacity="0"/>
+		<Property Wind="0"/>
+		<Property CastShadow="0"/>
+		<Property AlphaTest="0"/>
+		<Property TwoSidedShading="0"/>
+		<Property TranslucentShading="0"/>
+		<Property UOffset="0.000000"/>
+		<Property VOffset="0.000000"/>
+		<Property USize="1.000000"/>
+		<Property VSize="1.000000"/>
+		<Property DepthWrite="1"/>
+		<Property Distortion="0"/>
+		<Property DepthSmooth="0"/>
+		<Property StretchFactor1="0.706989"/>
+		<Property StretchFactor2="0.706989"/>
+		<Property AnimationFramesX="0"/>
+		<Property AnimationFramesY="0"/>
+		<Property AnimationTime="0"/>
+		<Property TerrainDistortedMesh="0"/>
+		<Property TransparentDecal="0"/>
+		<Property Deposition="0"/>
+		<Property Planet="0"/>
+		<Property Special="None"/>
+		<Property AlphaBlend="Blend"/>
+	</Material>
+</Materials>
+<!-- Exported to Build (9893128)-->

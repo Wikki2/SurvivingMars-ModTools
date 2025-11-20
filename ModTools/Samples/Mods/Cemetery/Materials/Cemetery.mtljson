@@ -1,0 +1,13 @@
+{
+	"$persist_version": 0,
+	"$value": [{
+			"BaseColor": "Mod/yVELLlG/Textures/Graveyard_BC.dds",
+			"BaseColorChannel": 0,
+			"Name": "Cemetery",
+			"Normal": "Mod/yVELLlG/Textures/Graveyard_NM.dds",
+			"NormalChannel": 0,
+			"RM": "Mod/yVELLlG/Textures/Graveyard_RM.dds",
+			"RMChannel": 0,
+			"VertexColorUsages": []
+		}]
+}

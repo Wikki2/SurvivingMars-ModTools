@@ -1,0 +1,13 @@
+{
+	"$persist_version": 0,
+	"$value": [{
+			"BaseColor": "Mod/yVELLlG/Textures/default_bc.dds",
+			"BaseColorChannel": 0,
+			"Name": "Default",
+			"Normal": "Mod/yVELLlG/Textures/default_nm.dds",
+			"NormalChannel": 0,
+			"RM": "Mod/yVELLlG/Textures/default_rm.dds",
+			"RMChannel": 0,
+			"VertexColorUsages": []
+		}]
+}
